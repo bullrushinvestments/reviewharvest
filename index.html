@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ReviewHarvest - Collect Customer Testimonials on Autopilot</title>
+    <meta name="description" content="ReviewHarvest helps SMBs collect, manage, and showcase authentic customer testimonials. Boost trust and conversions with automated review collection.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ReviewHarvest - Automated Testimonial Collection for SMBs">
+    <meta property="og:description" content="Collect authentic customer testimonials automatically. Increase trust and conversions with ReviewHarvest.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://reviewharvest.com">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#fbbf24',
+                        secondary: '#7c3aed',
+                        accent: '#10b981'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Poppins', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5B00STQFQL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5B00STQFQL');
+    </script>
+</head>
+<body class="font-sans antialiased">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="font-display text-2xl font-bold text-secondary">
+                        ReviewHarvest
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="features.html" class="text-gray-700 hover:text-secondary transition">Features</a>
+                    <a href="pricing.html" class="text-gray-700 hover:text-secondary transition">Pricing</a>
+                    <a href="about.html" class="text-gray-700 hover:text-secondary transition">About</a>
+                    <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="bg-primary text-gray-900 px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                        Start Free Trial
+                    </a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-secondary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-4 space-y-3">
+                <a href="features.html" class="block text-gray-700 hover:text-secondary transition">Features</a>
+                <a href="pricing.html" class="block text-gray-700 hover:text-secondary transition">Pricing</a>
+                <a href="about.html" class="block text-gray-700 hover:text-secondary transition">About</a>
+                <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="block bg-primary text-gray-900 px-6 py-2 rounded-lg font-semibold text-center hover:bg-yellow-500 transition">
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-secondary via-purple-600 to-purple-800 text-white py-20 lg:py-32">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
+                        Collect Customer Testimonials on <span class="text-primary">Autopilot</span>
+                    </h1>
+                    <p class="text-xl text-purple-100 mb-8">
+                        Stop chasing customers for reviews. ReviewHarvest automatically collects, manages, and showcases authentic testimonials that boost trust and drive conversions.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="bg-primary text-gray-900 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-500 transition text-center">
+                            Start Free Trial
+                        </a>
+                        <a href="features.html" class="bg-white/10 backdrop-blur text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/20 transition text-center">
+                            See How It Works
+                        </a>
+                    </div>
+                    <p class="text-purple-200 text-sm mt-4">
+                        ✓ 14-day free trial &nbsp; ✓ No credit card required &nbsp; ✓ Cancel anytime
+                    </p>
+                </div>
+                <div class="hidden lg:block">
+                    <div class="bg-white/10 backdrop-blur rounded-2xl p-8 border border-white/20">
+                        <div class="space-y-4">
+                            <div class="bg-white rounded-lg p-6 shadow-xl">
+                                <div class="flex items-start space-x-3">
+                                    <div class="flex-shrink-0">
+                                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-2xl">
+                                            ⭐
+                                        </div>
+                                    </div>
+                                    <div class="flex-1">
+                                        <p class="text-gray-900 font-semibold mb-2">Sarah M.</p>
+                                        <p class="text-gray-600 text-sm">"ReviewHarvest increased our testimonials by 300% in just 2 months!"</p>
+                                        <div class="flex mt-2 text-primary">
+                                            ★★★★★
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="bg-white rounded-lg p-6 shadow-xl transform translate-x-8">
+                                <div class="flex items-start space-x-3">
+                                    <div class="flex-shrink-0">
+                                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-2xl">
+                                            ✓
+                                        </div>
+                                    </div>
+                                    <div class="flex-1">
+                                        <p class="text-gray-900 font-semibold mb-2">Mike D.</p>
+                                        <p class="text-gray-600 text-sm">"Finally, a simple way to get authentic customer reviews!"</p>
+                                        <div class="flex mt-2 text-primary">
+                                            ★★★★★
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Preview -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+                    Everything You Need to Collect <span class="text-secondary">Authentic Reviews</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-3xl mx-auto">
+                    Powerful features designed specifically for small and medium businesses
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Feature 1 -->
+                <div class="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-gray-900 mb-3">
+                        Automated Email Requests
+                    </h3>
+                    <p class="text-gray-600">
+                        Send perfectly timed review requests automatically after purchase or service completion. No manual follow-ups needed.
+                    </p>
+                </div>
+
+                <!-- Feature 2 -->
+                <div class="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-gray-900 mb-3">
+                        One-Click Review Forms
+                    </h3>
+                    <p class="text-gray-600">
+                        Beautiful, mobile-optimized review forms that customers can fill out in under 60 seconds. Maximize response rates.
+                    </p>
+                </div>
+
+                <!-- Feature 3 -->
+                <div class="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 3.055A9.001 9.001 0 1020.945 13H11V3.055z"/>
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.488 9H15V3.512A9.025 9.025 0 0120.488 9z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-gray-900 mb-3">
+                        Smart Analytics Dashboard
+                    </h3>
+                    <p class="text-gray-600">
+                        Track response rates, sentiment analysis, and review trends. Understand what customers love about your business.
+                    </p>
+                </div>
+
+                <!-- Feature 4 -->
+                <div class="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-primary/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-gray-900 mb-3">
+                        Embeddable Widgets
+                    </h3>
+                    <p class="text-gray-600">
+                        Showcase your best testimonials on your website with beautiful, customizable widgets. Copy-paste installation.
+                    </p>
+                </div>
+
+                <!-- Feature 5 -->
+                <div class="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-secondary/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-secondary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-gray-900 mb-3">
+                        Spam & Fake Review Detection
+                    </h3>
+                    <p class="text-gray-600">
+                        AI-powered filtering ensures only authentic, genuine testimonials make it to your showcase. Protect your reputation.
+                    </p>
+                </div>
+
+                <!-- Feature 6 -->
+                <div class="bg-white rounded-xl p-8 shadow-md hover:shadow-xl transition">
+                    <div class="w-14 h-14 bg-accent/10 rounded-lg flex items-center justify-center mb-6">
+                        <svg class="w-8 h-8 text-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-display text-xl font-bold text-gray-900 mb-3">
+                        Integrations & API
+                    </h3>
+                    <p class="text-gray-600">
+                        Connect with Shopify, WooCommerce, Salesforce, and 50+ platforms. Or use our API for custom workflows.
+                    </p>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="features.html" class="inline-block bg-secondary text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-purple-700 transition">
+                    Explore All Features
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Preview -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+                    Simple, Transparent <span class="text-primary">Pricing</span>
+                </h2>
+                <p class="text-xl text-gray-600 max-w-2xl mx-auto">
+                    Start free, upgrade when you're ready. No hidden fees, cancel anytime.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 max-w-5xl mx-auto">
+                <!-- Free Plan -->
+                <div class="bg-white border-2 border-gray-200 rounded-xl p-8 hover:shadow-lg transition">
+                    <h3 class="font-display text-2xl font-bold text-gray-900 mb-2">Free</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-gray-900">$0</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">Up to 10 reviews/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">Basic email templates</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">1 widget</span>
+                        </li>
+                    </ul>
+                    <a href="pricing.html" class="block w-full bg-gray-100 text-gray-900 px-6 py-3 rounded-lg font-semibold text-center hover:bg-gray-200 transition">
+                        Get Started
+                    </a>
+                </div>
+
+                <!-- Growth Plan (Popular) -->
+                <div class="bg-gradient-to-br from-primary to-yellow-500 rounded-xl p-8 transform lg:scale-105 shadow-xl relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-secondary text-white px-4 py-1 rounded-full text-sm font-semibold">Most Popular</span>
+                    </div>
+                    <h3 class="font-display text-2xl font-bold text-gray-900 mb-2">Growth</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-gray-900">$19</span>
+                        <span class="text-gray-800">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-gray-900 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-900 font-medium">Up to 100 reviews/month</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-gray-900 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-900 font-medium">Automated campaigns</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-gray-900 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-900 font-medium">Unlimited widgets</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-gray-900 mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-900 font-medium">Basic analytics</span>
+                        </li>
+                    </ul>
+                    <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="block w-full bg-gray-900 text-white px-6 py-3 rounded-lg font-semibold text-center hover:bg-gray-800 transition">
+                        Start Free Trial
+                    </a>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="bg-white border-2 border-gray-200 rounded-xl p-8 hover:shadow-lg transition">
+                    <h3 class="font-display text-2xl font-bold text-gray-900 mb-2">Pro</h3>
+                    <div class="mb-6">
+                        <span class="text-4xl font-bold text-gray-900">$39</span>
+                        <span class="text-gray-600">/month</span>
+                    </div>
+                    <ul class="space-y-3 mb-8">
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">Unlimited reviews</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">Advanced analytics</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">API access</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">Priority support</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="w-5 h-5 text-accent mr-2 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                            </svg>
+                            <span class="text-gray-600">White-label options</span>
+                        </li>
+                    </ul>
+                    <a href="https://buy.stripe.com/00w6oJc8g6o43jo39h7Vm0m" class="block w-full bg-secondary text-white px-6 py-3 rounded-lg font-semibold text-center hover:bg-purple-700 transition">
+                        Start Free Trial
+                    </a>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="pricing.html" class="text-secondary hover:text-purple-700 font-semibold">
+                    View detailed pricing comparison →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Testimonials -->
+    <section class="py-20 bg-gradient-to-br from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <h2 class="font-display text-3xl sm:text-4xl font-bold text-gray-900 mb-4">
+                    Trusted by <span class="text-accent">5,000+</span> Growing Businesses
+                </h2>
+                <p class="text-xl text-gray-600">
+                    See what our customers are saying
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-white rounded-xl p-8 shadow-md">
+                    <div class="flex text-primary mb-4">
+                        ★★★★★
+                    </div>
+                    <p class="text-gray-700 mb-6">
+                        "ReviewHarvest transformed how we collect customer feedback. Our testimonial count went from 12 to over 200 in just 3 months. The automated emails are perfect!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-secondary rounded-full flex items-center justify-center text-white font-bold">
+                            SM
+                        </div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-gray-900">Sarah Mitchell</p>
+                            <p class="text-sm text-gray-600">Owner, Bella's Boutique</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-white rounded-xl p-8 shadow-md">
+                    <div class="flex text-primary mb-4">
+                        ★★★★★
+                    </div>
+                    <p class="text-gray-700 mb-6">
+                        "As a developer, I appreciate the simple API and widget system. Set it up in 10 minutes and it's been running perfectly for 6 months. Great ROI!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-accent rounded-full flex items-center justify-center text-white font-bold">
+                            MD
+                        </div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-gray-900">Mike Davidson</p>
+                            <p class="text-sm text-gray-600">CTO, TechFlow Solutions</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-white rounded-xl p-8 shadow-md">
+                    <div class="flex text-primary mb-4">
+                        ★★★★★
+                    </div>
+                    <p class="text-gray-700 mb-6">
+                        "The spam detection is incredible. We only get genuine, high-quality reviews. Our conversion rate improved by 34% after adding the widget to our homepage!"
+                    </p>
+                    <div class="flex items-center">
+                        <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white font-bold">
+                            JL
+                        </div>
+                        <div class="ml-4">
+                            <p class="font-semibold text-gray-900">Jessica Lee</p>
+                            <p class="text-sm text-gray-600">Marketing Director, HomeNest</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="mt-16 bg-secondary rounded-2xl p-12 text-center text-white">
+                <h3 class="font-display text-3xl font-bold mb-4">
+                    Ready to Grow Your Testimonial Collection?
+                </h3>
+                <p class="text-xl text-purple-100 mb-8 max-w-2xl mx-auto">
+                    Join thousands of businesses using ReviewHarvest to build trust and boost conversions
+                </p>
+                <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="inline-block bg-primary text-gray-900 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-500 transition">
+                    Start Your 14-Day Free Trial
+                </a>
+                <p class="text-purple-200 text-sm mt-4">
+                    No credit card required • Cancel anytime • Set up in under 5 minutes
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="font-display text-xl font-bold text-white mb-4">ReviewHarvest</h3>
+                    <p class="text-sm">
+                        Automated testimonial collection for growing businesses.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Product</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="features.html" class="hover:text-primary transition">Features</a></li>
+                        <li><a href="pricing.html" class="hover:text-primary transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Integrations</a></li>
+                        <li><a href="#" class="hover:text-primary transition">API Docs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html" class="hover:text-primary transition">About</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-primary transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                <p>&copy; 2024 ReviewHarvest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Toggle Script -->
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>

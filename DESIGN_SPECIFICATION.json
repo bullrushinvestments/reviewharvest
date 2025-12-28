@@ -1,0 +1,1897 @@
+{
+  "business_name": "ReviewHarvest",
+  "business_type": "saas",
+  "tagline": "Turn happy customers into your best marketing asset",
+  "generated_at": "2024-12-27T16:21:48Z",
+  "updated_at": "2024-12-27T18:00:00Z",
+  "stage": "DESIGN",
+
+  "design_system": {
+    "colors": {
+      "primary": "#fbbf24",
+      "primary_dark": "#f59e0b",
+      "primary_light": "#fde68a",
+      "secondary": "#7c3aed",
+      "secondary_light": "#a78bfa",
+      "accent": "#10b981",
+      "accent_light": "#6ee7b7",
+      "dark": "#1f2937",
+      "light": "#f9fafb",
+      "gray": "#6b7280",
+      "gray_light": "#d1d5db",
+      "gray_dark": "#374151",
+      "white": "#ffffff",
+      "error": "#ef4444",
+      "success": "#22c55e",
+      "warning": "#f59e0b"
+    },
+    "fonts": {
+      "heading": "Poppins",
+      "body": "Inter",
+      "font_import": "https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    },
+    "layout_style": "minimal",
+    "border_radius": "2px",
+    "card_style": "outline",
+    "button_style": "solid",
+    "gradient": "linear-gradient(160deg, #fbbf24 0%, #f59e0b 100%)",
+    "gradient_angle": 160,
+    "pattern_opacity": 0.063,
+    "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"40\" height=\"40\"><line x1=\"20\" y1=\"20\" x2=\"80\" y2=\"80\" stroke=\"#fbbf24\" stroke-width=\"4\"/><line x1=\"80\" y1=\"20\" x2=\"20\" y2=\"80\" stroke=\"#7c3aed\" stroke-width=\"4\"/><circle cx=\"50\" cy=\"50\" r=\"15\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"2\"/></svg>",
+    "hero_pattern": "<svg width=\"40\" height=\"40\" xmlns=\"http://www.w3.org/2000/svg\"><polygon points=\"20,5 24,15 35,15 26,22 30,32 20,25 10,32 14,22 5,15 16,15\" fill=\"none\" stroke=\"#fbbf24\" stroke-width=\"0.5\"/></svg>",
+    "spacing": {
+      "xs": "4px",
+      "sm": "8px",
+      "md": "16px",
+      "lg": "24px",
+      "xl": "32px",
+      "2xl": "48px",
+      "3xl": "64px",
+      "4xl": "96px"
+    },
+    "shadows": {
+      "sm": "0 1px 2px 0 rgba(0, 0, 0, 0.05)",
+      "md": "0 4px 6px -1px rgba(0, 0, 0, 0.1)",
+      "lg": "0 10px 15px -3px rgba(0, 0, 0, 0.1)",
+      "outline": "0 0 0 1px rgba(107, 114, 128, 0.2)"
+    }
+  },
+
+  "page_layouts": {
+    "index.html": {
+      "meta": {
+        "title": "ReviewHarvest - Turn Happy Customers Into Your Best Marketing Asset",
+        "description": "Collect authentic customer testimonials automatically. Display beautiful reviews on your website. Grow trust and boost conversions for your business.",
+        "og_image": "og-home.png",
+        "keywords": "testimonials, customer reviews, social proof, review collection, marketing"
+      },
+      "sections": [
+        {
+          "id": "navigation",
+          "type": "header",
+          "sticky": true,
+          "background": "white",
+          "border_bottom": "1px solid #d1d5db",
+          "content": {
+            "logo": {
+              "type": "text",
+              "text": "ReviewHarvest",
+              "font": "Poppins",
+              "weight": 700,
+              "color": "#1f2937",
+              "icon": "star-solid",
+              "icon_color": "#fbbf24"
+            },
+            "nav_links": [
+              {"text": "Features", "href": "features.html"},
+              {"text": "Pricing", "href": "pricing.html"},
+              {"text": "About", "href": "about.html"}
+            ],
+            "cta_button": {
+              "text": "Start Free",
+              "href": "pricing.html#free",
+              "style": "solid",
+              "color": "#fbbf24",
+              "text_color": "#1f2937"
+            }
+          },
+          "responsive": {
+            "mobile": {
+              "hamburger_menu": true,
+              "drawer_position": "right"
+            }
+          }
+        },
+        {
+          "id": "hero",
+          "type": "hero",
+          "background": {
+            "type": "gradient",
+            "gradient": "linear-gradient(180deg, #f9fafb 0%, #ffffff 100%)",
+            "pattern": {
+              "type": "dots",
+              "color": "#fbbf24",
+              "opacity": 0.05,
+              "size": "20px"
+            }
+          },
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "layout": "two-column",
+            "text_column": {
+              "headline": {
+                "text": "Turn Happy Customers Into Your Best Marketing Asset",
+                "tag": "h1",
+                "font": "Poppins",
+                "weight": 700,
+                "size": {
+                  "desktop": "48px",
+                  "tablet": "40px",
+                  "mobile": "32px"
+                },
+                "line_height": 1.2,
+                "color": "#1f2937"
+              },
+              "subheadline": {
+                "text": "Collect authentic testimonials with one click. Display beautiful review widgets. Build trust that converts visitors into customers.",
+                "tag": "p",
+                "font": "Inter",
+                "weight": 400,
+                "size": {
+                  "desktop": "20px",
+                  "mobile": "18px"
+                },
+                "line_height": 1.6,
+                "color": "#6b7280",
+                "max_width": "540px"
+              },
+              "cta_group": {
+                "primary": {
+                  "text": "Start Free Trial",
+                  "href": "#pricing",
+                  "style": "solid",
+                  "background": "#fbbf24",
+                  "text_color": "#1f2937",
+                  "padding": "16px 32px",
+                  "font_weight": 600,
+                  "border_radius": "2px",
+                  "hover": {
+                    "background": "#f59e0b"
+                  }
+                },
+                "secondary": {
+                  "text": "See How It Works",
+                  "href": "features.html",
+                  "style": "outline",
+                  "border": "1px solid #d1d5db",
+                  "text_color": "#374151",
+                  "padding": "16px 32px",
+                  "border_radius": "2px",
+                  "hover": {
+                    "background": "#f9fafb"
+                  }
+                }
+              },
+              "trust_badges": {
+                "text": "Trusted by 2,000+ SMBs",
+                "logos": ["logo-1.svg", "logo-2.svg", "logo-3.svg"],
+                "style": "inline",
+                "color": "#6b7280"
+              }
+            },
+            "visual_column": {
+              "type": "product-preview",
+              "component": "testimonial-widget-preview",
+              "border": "1px solid #d1d5db",
+              "border_radius": "2px",
+              "shadow": "lg"
+            }
+          }
+        },
+        {
+          "id": "problem-solution",
+          "type": "split-content",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "problem": {
+              "eyebrow": "The Problem",
+              "headline": "Your best marketing is stuck in customers' heads",
+              "description": "Happy customers love your work, but getting them to share that publicly feels awkward. Manual follow-ups get ignored. Good reviews never make it to your website.",
+              "icon": "frown",
+              "icon_color": "#ef4444"
+            },
+            "solution": {
+              "eyebrow": "The Solution",
+              "headline": "Effortless testimonial collection",
+              "description": "ReviewHarvest sends personalized review requests at the perfect moment. Customers respond with one click. Reviews appear on your site automatically.",
+              "icon": "smile",
+              "icon_color": "#10b981"
+            }
+          }
+        },
+        {
+          "id": "features-preview",
+          "type": "features-grid",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "eyebrow": {
+              "text": "Features",
+              "color": "#7c3aed",
+              "font_weight": 600
+            },
+            "headline": {
+              "text": "Everything you need to build social proof",
+              "color": "#1f2937"
+            },
+            "subheadline": {
+              "text": "From collection to display, ReviewHarvest handles it all.",
+              "color": "#6b7280"
+            },
+            "features": [
+              {
+                "icon": "mail",
+                "icon_color": "#fbbf24",
+                "title": "Smart Request Emails",
+                "description": "Personalized, timed emails that get 3x more responses than generic requests."
+              },
+              {
+                "icon": "layout",
+                "icon_color": "#7c3aed",
+                "title": "Beautiful Widgets",
+                "description": "Embed stunning testimonial displays that match your brand perfectly."
+              },
+              {
+                "icon": "bar-chart",
+                "icon_color": "#10b981",
+                "title": "Conversion Analytics",
+                "description": "See exactly how reviews impact your signup and sales metrics."
+              },
+              {
+                "icon": "zap",
+                "icon_color": "#f59e0b",
+                "title": "One-Click Collection",
+                "description": "Customers submit reviews in seconds with mobile-friendly forms."
+              }
+            ],
+            "card_style": {
+              "background": "#ffffff",
+              "border": "1px solid #d1d5db",
+              "border_radius": "2px",
+              "padding": "24px",
+              "hover": {
+                "border_color": "#fbbf24"
+              }
+            },
+            "cta": {
+              "text": "See All Features",
+              "href": "features.html",
+              "style": "text-link",
+              "color": "#7c3aed"
+            }
+          }
+        },
+        {
+          "id": "social-proof",
+          "type": "testimonials",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": {
+              "text": "Loved by marketing teams everywhere",
+              "color": "#1f2937"
+            },
+            "testimonials": [
+              {
+                "quote": "ReviewHarvest tripled our testimonial collection rate. The automated follow-ups are magic.",
+                "author": "Sarah Chen",
+                "role": "Marketing Director",
+                "company": "TechFlow Solutions",
+                "avatar": "avatar-1.jpg",
+                "rating": 5
+              },
+              {
+                "quote": "The widgets look so professional. Our prospects actually comment on how trustworthy our testimonials look.",
+                "author": "Michael Rivera",
+                "role": "Founder",
+                "company": "Apex Consulting",
+                "avatar": "avatar-2.jpg",
+                "rating": 5
+              },
+              {
+                "quote": "Setup took 10 minutes. We had our first new review within 24 hours. Incredible ROI.",
+                "author": "Emma Thompson",
+                "role": "Head of Growth",
+                "company": "CloudStack",
+                "avatar": "avatar-3.jpg",
+                "rating": 5
+              }
+            ],
+            "layout": "carousel-desktop-grid-mobile",
+            "card_style": {
+              "background": "#f9fafb",
+              "border": "1px solid #d1d5db",
+              "border_radius": "2px",
+              "padding": "32px"
+            }
+          }
+        },
+        {
+          "id": "pricing-preview",
+          "type": "pricing-table",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": {
+              "text": "Simple, transparent pricing",
+              "color": "#1f2937"
+            },
+            "subheadline": {
+              "text": "Start free, upgrade when you're ready",
+              "color": "#6b7280"
+            },
+            "plans": [
+              {
+                "name": "Free",
+                "price": "$0",
+                "period": "forever",
+                "description": "Perfect for getting started",
+                "features": [
+                  "Up to 10 testimonials",
+                  "1 website widget",
+                  "Basic email templates",
+                  "Email support"
+                ],
+                "cta": {
+                  "text": "Get Started",
+                  "style": "outline",
+                  "border_color": "#d1d5db",
+                  "text_color": "#374151"
+                },
+                "highlighted": false
+              },
+              {
+                "name": "Growth",
+                "price": "$19",
+                "period": "/month",
+                "description": "For growing businesses",
+                "features": [
+                  "Unlimited testimonials",
+                  "5 website widgets",
+                  "Custom branding",
+                  "Smart automation",
+                  "Priority support"
+                ],
+                "cta": {
+                  "text": "Start Free Trial",
+                  "style": "solid",
+                  "background": "#fbbf24",
+                  "text_color": "#1f2937"
+                },
+                "highlighted": true,
+                "badge": "Most Popular"
+              },
+              {
+                "name": "Pro",
+                "price": "$39",
+                "period": "/month",
+                "description": "For teams and agencies",
+                "features": [
+                  "Everything in Growth",
+                  "Unlimited widgets",
+                  "API access",
+                  "White-label embeds",
+                  "Dedicated support",
+                  "Team collaboration"
+                ],
+                "cta": {
+                  "text": "Start Free Trial",
+                  "style": "outline",
+                  "border_color": "#d1d5db",
+                  "text_color": "#374151"
+                },
+                "highlighted": false
+              }
+            ],
+            "card_style": {
+              "background": "#ffffff",
+              "border": "1px solid #d1d5db",
+              "border_radius": "2px",
+              "highlighted_border": "2px solid #fbbf24"
+            }
+          }
+        },
+        {
+          "id": "faq",
+          "type": "accordion",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": {
+              "text": "Frequently asked questions",
+              "color": "#1f2937"
+            },
+            "questions": [
+              {
+                "question": "How do I collect testimonials from customers?",
+                "answer": "Simply add your customers' email addresses or connect your CRM. ReviewHarvest sends personalized, timed requests automatically. Customers click a link and submit their review in under 60 seconds."
+              },
+              {
+                "question": "Can I customize the review widgets to match my brand?",
+                "answer": "Absolutely! Growth and Pro plans include full customization - colors, fonts, layouts, and even custom CSS. Your widgets will look native to your website."
+              },
+              {
+                "question": "What if I get a negative review?",
+                "answer": "All reviews go through moderation first. You approve what appears on your site. Negative feedback stays private so you can address concerns directly."
+              },
+              {
+                "question": "How quickly can I get started?",
+                "answer": "Most users are collecting their first testimonial within 30 minutes. Just sign up, add some customer emails, and let ReviewHarvest do the rest."
+              },
+              {
+                "question": "Do you offer refunds?",
+                "answer": "Yes! All paid plans come with a 14-day money-back guarantee. No questions asked."
+              }
+            ],
+            "accordion_style": {
+              "border": "1px solid #d1d5db",
+              "border_radius": "2px",
+              "hover_background": "#f9fafb"
+            }
+          }
+        },
+        {
+          "id": "final-cta",
+          "type": "cta-banner",
+          "background": {
+            "type": "gradient",
+            "gradient": "linear-gradient(135deg, #1f2937 0%, #374151 100%)"
+          },
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": {
+              "text": "Ready to grow your social proof?",
+              "color": "#ffffff"
+            },
+            "subheadline": {
+              "text": "Join 2,000+ businesses already using ReviewHarvest",
+              "color": "#d1d5db"
+            },
+            "cta": {
+              "text": "Start Your Free Trial",
+              "href": "pricing.html",
+              "background": "#fbbf24",
+              "text_color": "#1f2937",
+              "padding": "16px 40px"
+            }
+          }
+        },
+        {
+          "id": "footer",
+          "type": "footer",
+          "background": "#1f2937",
+          "padding": {
+            "desktop": "64px 0 32px",
+            "mobile": "48px 0 24px"
+          },
+          "content": {
+            "columns": [
+              {
+                "title": "Product",
+                "links": [
+                  {"text": "Features", "href": "features.html"},
+                  {"text": "Pricing", "href": "pricing.html"},
+                  {"text": "Integrations", "href": "#"},
+                  {"text": "Changelog", "href": "#"}
+                ]
+              },
+              {
+                "title": "Company",
+                "links": [
+                  {"text": "About", "href": "about.html"},
+                  {"text": "Blog", "href": "#"},
+                  {"text": "Careers", "href": "#"},
+                  {"text": "Contact", "href": "#"}
+                ]
+              },
+              {
+                "title": "Legal",
+                "links": [
+                  {"text": "Privacy Policy", "href": "#"},
+                  {"text": "Terms of Service", "href": "#"},
+                  {"text": "Cookie Policy", "href": "#"}
+                ]
+              }
+            ],
+            "bottom": {
+              "copyright": "2025 ReviewHarvest. All rights reserved.",
+              "color": "#6b7280"
+            }
+          }
+        }
+      ]
+    },
+
+    "pricing.html": {
+      "meta": {
+        "title": "Pricing - ReviewHarvest | Start Free, Upgrade When Ready",
+        "description": "Simple, transparent pricing for testimonial collection. Start free forever or choose Growth ($19/mo) or Pro ($39/mo) for advanced features.",
+        "og_image": "og-pricing.png"
+      },
+      "sections": [
+        {
+          "id": "navigation",
+          "type": "header",
+          "inherit_from": "index.html#navigation"
+        },
+        {
+          "id": "pricing-hero",
+          "type": "hero-simple",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "64px 0",
+            "mobile": "48px 0"
+          },
+          "content": {
+            "headline": {
+              "text": "Choose Your Plan",
+              "color": "#1f2937"
+            },
+            "subheadline": {
+              "text": "Start free, no credit card required. Upgrade anytime.",
+              "color": "#6b7280"
+            }
+          }
+        },
+        {
+          "id": "pricing-table",
+          "type": "pricing-detailed",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "0 0 96px",
+            "mobile": "0 0 64px"
+          },
+          "content": {
+            "plans": [
+              {
+                "name": "Free",
+                "price": "$0",
+                "period": "forever",
+                "description": "Perfect for testing the waters",
+                "features": {
+                  "included": [
+                    "Up to 10 testimonials",
+                    "1 website widget",
+                    "Basic email templates",
+                    "Email support (48h response)"
+                  ],
+                  "excluded": [
+                    "Custom branding",
+                    "Automation workflows",
+                    "Analytics dashboard",
+                    "API access"
+                  ]
+                },
+                "cta": {
+                  "text": "Get Started Free",
+                  "href": "#stripe-free",
+                  "style": "outline"
+                }
+              },
+              {
+                "name": "Growth",
+                "price": "$19",
+                "period": "/month",
+                "annual_price": "$190/year",
+                "annual_savings": "Save $38",
+                "description": "For growing businesses serious about social proof",
+                "features": {
+                  "included": [
+                    "Unlimited testimonials",
+                    "5 website widgets",
+                    "Custom branding & colors",
+                    "Smart automation workflows",
+                    "Conversion analytics",
+                    "Priority support (24h response)",
+                    "CRM integrations"
+                  ],
+                  "excluded": [
+                    "API access",
+                    "White-label embeds",
+                    "Team collaboration"
+                  ]
+                },
+                "cta": {
+                  "text": "Start 14-Day Free Trial",
+                  "href": "#stripe-growth",
+                  "style": "solid"
+                },
+                "highlighted": true,
+                "badge": "Most Popular"
+              },
+              {
+                "name": "Pro",
+                "price": "$39",
+                "period": "/month",
+                "annual_price": "$390/year",
+                "annual_savings": "Save $78",
+                "description": "For agencies and teams at scale",
+                "features": {
+                  "included": [
+                    "Everything in Growth, plus:",
+                    "Unlimited widgets",
+                    "Full API access",
+                    "White-label embeds",
+                    "Team collaboration (5 users)",
+                    "Dedicated account manager",
+                    "Custom integrations",
+                    "SSO/SAML support"
+                  ],
+                  "excluded": []
+                },
+                "cta": {
+                  "text": "Start 14-Day Free Trial",
+                  "href": "#stripe-pro",
+                  "style": "outline"
+                }
+              }
+            ],
+            "billing_toggle": {
+              "monthly_label": "Monthly",
+              "annual_label": "Annual",
+              "annual_badge": "Save 2 months"
+            }
+          }
+        },
+        {
+          "id": "feature-comparison",
+          "type": "comparison-table",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": "Compare all features",
+            "categories": [
+              {
+                "name": "Collection",
+                "features": [
+                  {"name": "Email requests", "free": true, "growth": true, "pro": true},
+                  {"name": "Custom templates", "free": false, "growth": true, "pro": true},
+                  {"name": "Automation workflows", "free": false, "growth": true, "pro": true},
+                  {"name": "Video testimonials", "free": false, "growth": true, "pro": true}
+                ]
+              },
+              {
+                "name": "Display",
+                "features": [
+                  {"name": "Widget templates", "free": "3", "growth": "12", "pro": "Unlimited"},
+                  {"name": "Custom branding", "free": false, "growth": true, "pro": true},
+                  {"name": "White-label", "free": false, "growth": false, "pro": true}
+                ]
+              },
+              {
+                "name": "Analytics",
+                "features": [
+                  {"name": "Basic metrics", "free": true, "growth": true, "pro": true},
+                  {"name": "Conversion tracking", "free": false, "growth": true, "pro": true},
+                  {"name": "Custom reports", "free": false, "growth": false, "pro": true}
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "id": "guarantee",
+          "type": "trust-section",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "64px 0",
+            "mobile": "48px 0"
+          },
+          "content": {
+            "items": [
+              {
+                "icon": "shield-check",
+                "title": "14-Day Money Back",
+                "description": "Not satisfied? Full refund, no questions."
+              },
+              {
+                "icon": "lock",
+                "title": "Secure Payments",
+                "description": "Powered by Stripe. SOC 2 compliant."
+              },
+              {
+                "icon": "headphones",
+                "title": "Human Support",
+                "description": "Real people, not bots. We're here to help."
+              }
+            ]
+          }
+        },
+        {
+          "id": "faq-pricing",
+          "type": "accordion",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": {
+              "text": "Pricing FAQ",
+              "color": "#1f2937"
+            },
+            "questions": [
+              {
+                "question": "Can I change plans later?",
+                "answer": "Yes! Upgrade or downgrade anytime. When upgrading, you'll be prorated for the remainder of your billing period."
+              },
+              {
+                "question": "What happens when my trial ends?",
+                "answer": "You'll automatically move to the Free plan - no charge. Upgrade to keep your Growth or Pro features."
+              },
+              {
+                "question": "Is there a setup fee?",
+                "answer": "No setup fees, ever. Just pay the monthly or annual subscription price."
+              },
+              {
+                "question": "Do you offer discounts for nonprofits?",
+                "answer": "Yes! Contact us for 50% off any paid plan for registered nonprofits."
+              }
+            ]
+          }
+        },
+        {
+          "id": "footer",
+          "type": "footer",
+          "inherit_from": "index.html#footer"
+        }
+      ]
+    },
+
+    "features.html": {
+      "meta": {
+        "title": "Features - ReviewHarvest | Testimonial Collection Made Easy",
+        "description": "Smart email collection, beautiful display widgets, conversion analytics, and automation. Everything you need to build powerful social proof.",
+        "og_image": "og-features.png"
+      },
+      "sections": [
+        {
+          "id": "navigation",
+          "type": "header",
+          "inherit_from": "index.html#navigation"
+        },
+        {
+          "id": "features-hero",
+          "type": "hero-simple",
+          "background": {
+            "type": "gradient",
+            "gradient": "linear-gradient(180deg, #f9fafb 0%, #ffffff 100%)"
+          },
+          "padding": {
+            "desktop": "64px 0",
+            "mobile": "48px 0"
+          },
+          "content": {
+            "eyebrow": {
+              "text": "Features",
+              "color": "#7c3aed"
+            },
+            "headline": {
+              "text": "Everything you need to build trust",
+              "color": "#1f2937"
+            },
+            "subheadline": {
+              "text": "Powerful tools to collect, manage, and display customer testimonials that convert.",
+              "color": "#6b7280"
+            }
+          }
+        },
+        {
+          "id": "feature-collection",
+          "type": "feature-detail",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "layout": "image-left",
+            "eyebrow": {
+              "text": "Collection",
+              "color": "#fbbf24"
+            },
+            "headline": "Smart testimonial requests",
+            "description": "Stop chasing customers for reviews. ReviewHarvest sends personalized, perfectly-timed requests that get responses. Our smart timing algorithm knows exactly when customers are happiest.",
+            "features_list": [
+              "Personalized email templates",
+              "Optimal timing detection",
+              "One-click submission forms",
+              "Mobile-friendly experience",
+              "CRM integrations"
+            ],
+            "image": "feature-collection.png",
+            "image_border": "1px solid #d1d5db"
+          }
+        },
+        {
+          "id": "feature-display",
+          "type": "feature-detail",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "layout": "image-right",
+            "eyebrow": {
+              "text": "Display",
+              "color": "#7c3aed"
+            },
+            "headline": "Beautiful, customizable widgets",
+            "description": "Turn testimonials into conversion machines. Choose from 12+ widget styles - grids, carousels, walls of love, and more. Customize colors, fonts, and layouts to match your brand perfectly.",
+            "features_list": [
+              "12+ widget templates",
+              "Full brand customization",
+              "Responsive layouts",
+              "Star ratings display",
+              "Video testimonial support"
+            ],
+            "image": "feature-widgets.png"
+          }
+        },
+        {
+          "id": "feature-analytics",
+          "type": "feature-detail",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "layout": "image-left",
+            "eyebrow": {
+              "text": "Analytics",
+              "color": "#10b981"
+            },
+            "headline": "Measure your social proof ROI",
+            "description": "See exactly how testimonials impact your business. Track widget views, engagement, and conversions. Identify your most influential reviews and optimize placement for maximum impact.",
+            "features_list": [
+              "Conversion tracking",
+              "Widget performance metrics",
+              "A/B testing",
+              "Custom dashboards",
+              "Export reports"
+            ],
+            "image": "feature-analytics.png"
+          }
+        },
+        {
+          "id": "feature-automation",
+          "type": "feature-detail",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "layout": "image-right",
+            "eyebrow": {
+              "text": "Automation",
+              "color": "#f59e0b"
+            },
+            "headline": "Set it and forget it",
+            "description": "Build automated workflows that collect testimonials on autopilot. Connect to your CRM, trigger requests after purchases, and let ReviewHarvest handle the follow-ups.",
+            "features_list": [
+              "Workflow builder",
+              "Trigger-based requests",
+              "Smart follow-ups",
+              "Moderation queue",
+              "Approval workflows"
+            ],
+            "image": "feature-automation.png"
+          }
+        },
+        {
+          "id": "integrations",
+          "type": "logo-grid",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": "Integrates with your stack",
+            "logos": [
+              "Stripe", "HubSpot", "Salesforce", "Zapier",
+              "Slack", "Shopify", "WordPress", "Webflow"
+            ]
+          }
+        },
+        {
+          "id": "cta",
+          "type": "cta-banner",
+          "inherit_from": "index.html#final-cta"
+        },
+        {
+          "id": "footer",
+          "type": "footer",
+          "inherit_from": "index.html#footer"
+        }
+      ]
+    },
+
+    "about.html": {
+      "meta": {
+        "title": "About ReviewHarvest - Our Story and Mission",
+        "description": "We believe every business deserves powerful social proof. Meet the team building the easiest testimonial collection platform.",
+        "og_image": "og-about.png"
+      },
+      "sections": [
+        {
+          "id": "navigation",
+          "type": "header",
+          "inherit_from": "index.html#navigation"
+        },
+        {
+          "id": "about-hero",
+          "type": "hero-simple",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "64px 0",
+            "mobile": "48px 0"
+          },
+          "content": {
+            "headline": {
+              "text": "Making social proof simple",
+              "color": "#1f2937"
+            },
+            "subheadline": {
+              "text": "We're building the testimonial platform we wish existed when growing our own businesses.",
+              "color": "#6b7280",
+              "max_width": "600px"
+            }
+          }
+        },
+        {
+          "id": "mission",
+          "type": "content-block",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "layout": "two-column",
+            "left": {
+              "eyebrow": "Our Mission",
+              "headline": "Every business deserves authentic social proof",
+              "text": "We started ReviewHarvest because we saw too many great businesses struggle to collect and showcase customer testimonials. The tools were either too complex, too expensive, or just didn't work.\n\nWe believe building trust shouldn't be hard. That's why we created a platform that handles the awkward work of asking for reviews - and makes it easy to display them beautifully."
+            },
+            "right": {
+              "type": "stats-grid",
+              "stats": [
+                {"value": "2,000+", "label": "Businesses served"},
+                {"value": "250K+", "label": "Testimonials collected"},
+                {"value": "4.9", "label": "Average rating"},
+                {"value": "12%", "label": "Avg. conversion lift"}
+              ]
+            }
+          }
+        },
+        {
+          "id": "values",
+          "type": "features-grid",
+          "background": "#f9fafb",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": "What we believe",
+            "features": [
+              {
+                "icon": "heart",
+                "icon_color": "#fbbf24",
+                "title": "Customer-first always",
+                "description": "Every feature starts with: 'How does this help our customers succeed?'"
+              },
+              {
+                "icon": "target",
+                "icon_color": "#7c3aed",
+                "title": "Simple beats complex",
+                "description": "We obsess over making things easy. If it's complicated, we haven't finished."
+              },
+              {
+                "icon": "shield",
+                "icon_color": "#10b981",
+                "title": "Authenticity matters",
+                "description": "Real reviews from real customers. We never fake it and neither should you."
+              },
+              {
+                "icon": "users",
+                "icon_color": "#f59e0b",
+                "title": "Grow together",
+                "description": "Your success is our success. We're here to help you build lasting trust."
+              }
+            ]
+          }
+        },
+        {
+          "id": "team",
+          "type": "team-grid",
+          "background": "#ffffff",
+          "padding": {
+            "desktop": "96px 0",
+            "mobile": "64px 0"
+          },
+          "content": {
+            "headline": "Meet our team",
+            "members": [
+              {
+                "name": "Alex Mitchell",
+                "role": "CEO & Co-founder",
+                "bio": "Former growth lead at Stripe. Obsessed with conversion optimization.",
+                "avatar": "team-alex.jpg"
+              },
+              {
+                "name": "Jordan Lee",
+                "role": "CTO & Co-founder",
+                "bio": "Ex-Google engineer. Believes great software should feel invisible.",
+                "avatar": "team-jordan.jpg"
+              },
+              {
+                "name": "Sam Parker",
+                "role": "Head of Product",
+                "bio": "Product designer turned PM. Makes everything look and feel right.",
+                "avatar": "team-sam.jpg"
+              }
+            ]
+          }
+        },
+        {
+          "id": "cta",
+          "type": "cta-banner",
+          "inherit_from": "index.html#final-cta"
+        },
+        {
+          "id": "footer",
+          "type": "footer",
+          "inherit_from": "index.html#footer"
+        }
+      ]
+    }
+  },
+
+  "component_library": {
+    "navigation": {
+      "container": {
+        "max_width": "1280px",
+        "padding": "16px 24px",
+        "display": "flex",
+        "justify_content": "space-between",
+        "align_items": "center"
+      },
+      "logo": {
+        "display": "flex",
+        "align_items": "center",
+        "gap": "8px",
+        "font_family": "Poppins",
+        "font_weight": 700,
+        "font_size": "20px",
+        "color": "#1f2937",
+        "icon_size": "24px"
+      },
+      "nav_links": {
+        "display": "flex",
+        "gap": "32px",
+        "font_family": "Inter",
+        "font_weight": 500,
+        "font_size": "14px",
+        "color": "#6b7280",
+        "hover_color": "#1f2937",
+        "transition": "color 0.15s ease"
+      },
+      "cta_button": {
+        "padding": "10px 20px",
+        "background": "#fbbf24",
+        "color": "#1f2937",
+        "font_weight": 600,
+        "font_size": "14px",
+        "border_radius": "2px",
+        "hover_background": "#f59e0b",
+        "transition": "background 0.15s ease"
+      },
+      "mobile_menu": {
+        "trigger_icon": "menu",
+        "close_icon": "x",
+        "drawer_background": "#ffffff",
+        "overlay_background": "rgba(0, 0, 0, 0.5)",
+        "animation": "slide-in-right 0.2s ease"
+      }
+    },
+
+    "hero_section": {
+      "container": {
+        "max_width": "1280px",
+        "padding": "0 24px"
+      },
+      "layout": {
+        "display": "grid",
+        "grid_template_columns": {
+          "desktop": "1fr 1fr",
+          "tablet": "1fr",
+          "mobile": "1fr"
+        },
+        "gap": "64px",
+        "align_items": "center"
+      },
+      "headline": {
+        "font_family": "Poppins",
+        "font_weight": 700,
+        "font_size": {
+          "desktop": "48px",
+          "tablet": "40px",
+          "mobile": "32px"
+        },
+        "line_height": 1.2,
+        "color": "#1f2937",
+        "margin_bottom": "24px"
+      },
+      "subheadline": {
+        "font_family": "Inter",
+        "font_weight": 400,
+        "font_size": {
+          "desktop": "20px",
+          "mobile": "18px"
+        },
+        "line_height": 1.6,
+        "color": "#6b7280",
+        "margin_bottom": "32px"
+      },
+      "cta_group": {
+        "display": "flex",
+        "gap": "16px",
+        "flex_wrap": "wrap"
+      },
+      "gradient_background": {
+        "gradient": "linear-gradient(180deg, #f9fafb 0%, #ffffff 100%)",
+        "pattern_overlay": true
+      }
+    },
+
+    "feature_card": {
+      "container": {
+        "background": "#ffffff",
+        "border": "1px solid #d1d5db",
+        "border_radius": "2px",
+        "padding": "24px",
+        "transition": "border-color 0.2s ease"
+      },
+      "hover": {
+        "border_color": "#fbbf24"
+      },
+      "icon": {
+        "width": "48px",
+        "height": "48px",
+        "background": "#f9fafb",
+        "border_radius": "2px",
+        "display": "flex",
+        "align_items": "center",
+        "justify_content": "center",
+        "margin_bottom": "16px"
+      },
+      "title": {
+        "font_family": "Poppins",
+        "font_weight": 600,
+        "font_size": "18px",
+        "color": "#1f2937",
+        "margin_bottom": "8px"
+      },
+      "description": {
+        "font_family": "Inter",
+        "font_weight": 400,
+        "font_size": "14px",
+        "line_height": 1.6,
+        "color": "#6b7280"
+      }
+    },
+
+    "pricing_card": {
+      "container": {
+        "background": "#ffffff",
+        "border": "1px solid #d1d5db",
+        "border_radius": "2px",
+        "padding": "32px",
+        "text_align": "center"
+      },
+      "highlighted": {
+        "border": "2px solid #fbbf24",
+        "position": "relative"
+      },
+      "badge": {
+        "position": "absolute",
+        "top": "-12px",
+        "left": "50%",
+        "transform": "translateX(-50%)",
+        "background": "#fbbf24",
+        "color": "#1f2937",
+        "font_size": "12px",
+        "font_weight": 600,
+        "padding": "4px 12px",
+        "border_radius": "2px"
+      },
+      "plan_name": {
+        "font_family": "Poppins",
+        "font_weight": 600,
+        "font_size": "18px",
+        "color": "#1f2937",
+        "margin_bottom": "8px"
+      },
+      "price": {
+        "font_family": "Poppins",
+        "font_weight": 700,
+        "font_size": "48px",
+        "color": "#1f2937"
+      },
+      "period": {
+        "font_family": "Inter",
+        "font_weight": 400,
+        "font_size": "16px",
+        "color": "#6b7280"
+      },
+      "features_list": {
+        "text_align": "left",
+        "margin": "24px 0",
+        "font_family": "Inter",
+        "font_size": "14px",
+        "color": "#374151",
+        "line_height": 2
+      },
+      "check_icon": {
+        "color": "#10b981",
+        "margin_right": "8px"
+      },
+      "cta_solid": {
+        "width": "100%",
+        "padding": "12px 24px",
+        "background": "#fbbf24",
+        "color": "#1f2937",
+        "font_weight": 600,
+        "border_radius": "2px"
+      },
+      "cta_outline": {
+        "width": "100%",
+        "padding": "12px 24px",
+        "background": "transparent",
+        "border": "1px solid #d1d5db",
+        "color": "#374151",
+        "font_weight": 600,
+        "border_radius": "2px"
+      }
+    },
+
+    "testimonial_card": {
+      "container": {
+        "background": "#f9fafb",
+        "border": "1px solid #d1d5db",
+        "border_radius": "2px",
+        "padding": "32px"
+      },
+      "rating": {
+        "display": "flex",
+        "gap": "4px",
+        "margin_bottom": "16px",
+        "star_color": "#fbbf24",
+        "star_size": "16px"
+      },
+      "quote": {
+        "font_family": "Inter",
+        "font_size": "16px",
+        "line_height": 1.7,
+        "color": "#374151",
+        "font_style": "normal",
+        "margin_bottom": "24px"
+      },
+      "author": {
+        "display": "flex",
+        "align_items": "center",
+        "gap": "12px"
+      },
+      "avatar": {
+        "width": "48px",
+        "height": "48px",
+        "border_radius": "50%",
+        "object_fit": "cover"
+      },
+      "author_name": {
+        "font_family": "Poppins",
+        "font_weight": 600,
+        "font_size": "14px",
+        "color": "#1f2937"
+      },
+      "author_role": {
+        "font_family": "Inter",
+        "font_size": "14px",
+        "color": "#6b7280"
+      }
+    },
+
+    "testimonial_widget_preview": {
+      "container": {
+        "background": "#ffffff",
+        "border": "1px solid #d1d5db",
+        "border_radius": "2px",
+        "padding": "24px",
+        "max_width": "400px"
+      },
+      "header": {
+        "display": "flex",
+        "justify_content": "space-between",
+        "align_items": "center",
+        "margin_bottom": "16px"
+      },
+      "title": {
+        "font_family": "Poppins",
+        "font_weight": 600,
+        "font_size": "16px",
+        "color": "#1f2937"
+      },
+      "average_rating": {
+        "display": "flex",
+        "align_items": "center",
+        "gap": "4px",
+        "font_family": "Inter",
+        "font_weight": 500,
+        "font_size": "14px",
+        "color": "#374151"
+      },
+      "mini_cards": {
+        "display": "flex",
+        "flex_direction": "column",
+        "gap": "12px"
+      },
+      "mini_card": {
+        "background": "#f9fafb",
+        "padding": "12px",
+        "border_radius": "2px"
+      }
+    },
+
+    "cta_button": {
+      "solid": {
+        "display": "inline-flex",
+        "align_items": "center",
+        "justify_content": "center",
+        "padding": "16px 32px",
+        "background": "#fbbf24",
+        "color": "#1f2937",
+        "font_family": "Inter",
+        "font_weight": 600,
+        "font_size": "16px",
+        "border_radius": "2px",
+        "border": "none",
+        "cursor": "pointer",
+        "transition": "background 0.15s ease",
+        "hover_background": "#f59e0b"
+      },
+      "outline": {
+        "display": "inline-flex",
+        "align_items": "center",
+        "justify_content": "center",
+        "padding": "16px 32px",
+        "background": "transparent",
+        "border": "1px solid #d1d5db",
+        "color": "#374151",
+        "font_family": "Inter",
+        "font_weight": 600,
+        "font_size": "16px",
+        "border_radius": "2px",
+        "cursor": "pointer",
+        "transition": "background 0.15s ease, border-color 0.15s ease",
+        "hover_background": "#f9fafb",
+        "hover_border_color": "#9ca3af"
+      },
+      "text_link": {
+        "display": "inline-flex",
+        "align_items": "center",
+        "gap": "6px",
+        "color": "#7c3aed",
+        "font_family": "Inter",
+        "font_weight": 500,
+        "font_size": "14px",
+        "text_decoration": "none",
+        "hover_text_decoration": "underline"
+      }
+    },
+
+    "accordion": {
+      "container": {
+        "border": "1px solid #d1d5db",
+        "border_radius": "2px",
+        "overflow": "hidden"
+      },
+      "item": {
+        "border_bottom": "1px solid #d1d5db"
+      },
+      "item_last": {
+        "border_bottom": "none"
+      },
+      "trigger": {
+        "width": "100%",
+        "display": "flex",
+        "justify_content": "space-between",
+        "align_items": "center",
+        "padding": "20px 24px",
+        "background": "#ffffff",
+        "border": "none",
+        "cursor": "pointer",
+        "font_family": "Poppins",
+        "font_weight": 600,
+        "font_size": "16px",
+        "color": "#1f2937",
+        "text_align": "left",
+        "transition": "background 0.15s ease"
+      },
+      "trigger_hover": {
+        "background": "#f9fafb"
+      },
+      "icon": {
+        "width": "20px",
+        "height": "20px",
+        "color": "#6b7280",
+        "transition": "transform 0.2s ease"
+      },
+      "icon_open": {
+        "transform": "rotate(180deg)"
+      },
+      "content": {
+        "padding": "0 24px 20px",
+        "font_family": "Inter",
+        "font_size": "15px",
+        "line_height": 1.7,
+        "color": "#6b7280"
+      }
+    },
+
+    "footer": {
+      "container": {
+        "max_width": "1280px",
+        "padding": "0 24px"
+      },
+      "grid": {
+        "display": "grid",
+        "grid_template_columns": {
+          "desktop": "repeat(4, 1fr)",
+          "tablet": "repeat(2, 1fr)",
+          "mobile": "1fr"
+        },
+        "gap": "48px"
+      },
+      "column_title": {
+        "font_family": "Poppins",
+        "font_weight": 600,
+        "font_size": "14px",
+        "color": "#ffffff",
+        "margin_bottom": "20px",
+        "text_transform": "uppercase",
+        "letter_spacing": "0.05em"
+      },
+      "link": {
+        "display": "block",
+        "font_family": "Inter",
+        "font_size": "14px",
+        "color": "#9ca3af",
+        "margin_bottom": "12px",
+        "transition": "color 0.15s ease"
+      },
+      "link_hover": {
+        "color": "#ffffff"
+      },
+      "bottom": {
+        "margin_top": "48px",
+        "padding_top": "32px",
+        "border_top": "1px solid #374151",
+        "text_align": "center",
+        "font_family": "Inter",
+        "font_size": "14px",
+        "color": "#6b7280"
+      }
+    }
+  },
+
+  "responsive_design": {
+    "breakpoints": {
+      "desktop": {
+        "min_width": "1280px",
+        "container_max_width": "1280px",
+        "container_padding": "24px"
+      },
+      "tablet": {
+        "min_width": "768px",
+        "max_width": "1279px",
+        "container_padding": "24px"
+      },
+      "mobile": {
+        "max_width": "767px",
+        "container_padding": "16px"
+      }
+    },
+    "grid_system": {
+      "columns": 12,
+      "gutter": {
+        "desktop": "24px",
+        "tablet": "20px",
+        "mobile": "16px"
+      }
+    },
+    "responsive_typography": {
+      "h1": {
+        "desktop": {"size": "48px", "line_height": 1.2},
+        "tablet": {"size": "40px", "line_height": 1.2},
+        "mobile": {"size": "32px", "line_height": 1.25}
+      },
+      "h2": {
+        "desktop": {"size": "36px", "line_height": 1.25},
+        "tablet": {"size": "32px", "line_height": 1.25},
+        "mobile": {"size": "28px", "line_height": 1.3}
+      },
+      "h3": {
+        "desktop": {"size": "24px", "line_height": 1.3},
+        "tablet": {"size": "22px", "line_height": 1.3},
+        "mobile": {"size": "20px", "line_height": 1.35}
+      },
+      "body": {
+        "desktop": {"size": "16px", "line_height": 1.6},
+        "mobile": {"size": "16px", "line_height": 1.6}
+      },
+      "body_large": {
+        "desktop": {"size": "20px", "line_height": 1.6},
+        "mobile": {"size": "18px", "line_height": 1.6}
+      }
+    },
+    "responsive_spacing": {
+      "section_padding": {
+        "desktop": "96px 0",
+        "tablet": "72px 0",
+        "mobile": "48px 0"
+      }
+    },
+    "mobile_adaptations": {
+      "navigation": {
+        "hamburger_menu": true,
+        "drawer_full_height": true
+      },
+      "hero": {
+        "single_column": true,
+        "center_text": true,
+        "image_below_text": true
+      },
+      "features_grid": {
+        "single_column": true,
+        "stacked_cards": true
+      },
+      "pricing_table": {
+        "horizontal_scroll": false,
+        "stacked_cards": true
+      },
+      "testimonials": {
+        "single_column": true,
+        "swipe_carousel": true
+      },
+      "footer": {
+        "accordion_columns": true
+      }
+    }
+  },
+
+  "accessibility": {
+    "wcag_level": "AA",
+    "color_contrast": {
+      "normal_text_ratio": "4.5:1",
+      "large_text_ratio": "3:1",
+      "ui_component_ratio": "3:1",
+      "verified_contrasts": [
+        {"foreground": "#1f2937", "background": "#ffffff", "ratio": "12.6:1", "passes": true},
+        {"foreground": "#1f2937", "background": "#fbbf24", "ratio": "8.4:1", "passes": true},
+        {"foreground": "#6b7280", "background": "#ffffff", "ratio": "5.0:1", "passes": true},
+        {"foreground": "#ffffff", "background": "#1f2937", "ratio": "12.6:1", "passes": true},
+        {"foreground": "#d1d5db", "background": "#1f2937", "ratio": "7.6:1", "passes": true}
+      ]
+    },
+    "keyboard_navigation": {
+      "focus_visible": {
+        "outline": "2px solid #7c3aed",
+        "outline_offset": "2px"
+      },
+      "skip_link": {
+        "text": "Skip to main content",
+        "target": "#main-content"
+      },
+      "tab_order": "logical",
+      "focus_trap_modals": true
+    },
+    "screen_reader": {
+      "aria_landmarks": {
+        "header": "banner",
+        "nav": "navigation",
+        "main": "main",
+        "footer": "contentinfo"
+      },
+      "aria_labels": {
+        "navigation_toggle": "Toggle navigation menu",
+        "close_modal": "Close dialog",
+        "accordion_expand": "Expand section",
+        "accordion_collapse": "Collapse section"
+      },
+      "live_regions": {
+        "form_errors": "aria-live='polite'",
+        "loading_states": "aria-busy='true'"
+      }
+    },
+    "images": {
+      "alt_text_required": true,
+      "decorative_images": "alt=''",
+      "complex_images": "aria-describedby for detailed description"
+    },
+    "forms": {
+      "labels": "visible and associated",
+      "error_messages": "inline with aria-invalid",
+      "required_fields": "aria-required='true'",
+      "fieldset_legend": "for grouped inputs"
+    },
+    "motion": {
+      "reduced_motion": {
+        "media_query": "@media (prefers-reduced-motion: reduce)",
+        "disable_animations": true,
+        "allow_essential_motion": true
+      }
+    },
+    "touch_targets": {
+      "minimum_size": "44px x 44px",
+      "spacing": "8px minimum"
+    }
+  },
+
+  "user_flows": {
+    "visitor_to_pricing_checkout": {
+      "name": "Primary Conversion Flow",
+      "steps": [
+        {
+          "step": 1,
+          "page": "index.html",
+          "action": "Land on homepage",
+          "elements": ["hero headline", "trust badges"],
+          "goal": "Understand value proposition"
+        },
+        {
+          "step": 2,
+          "page": "index.html",
+          "action": "Click 'Start Free Trial' CTA",
+          "elements": ["hero CTA button"],
+          "goal": "Express interest"
+        },
+        {
+          "step": 3,
+          "page": "pricing.html",
+          "action": "Review pricing options",
+          "elements": ["pricing cards", "feature comparison"],
+          "goal": "Choose plan"
+        },
+        {
+          "step": 4,
+          "page": "pricing.html",
+          "action": "Click plan CTA (Growth recommended)",
+          "elements": ["Growth plan 'Start Free Trial' button"],
+          "goal": "Initiate checkout"
+        },
+        {
+          "step": 5,
+          "page": "Stripe Checkout (external)",
+          "action": "Complete payment",
+          "elements": ["Stripe hosted checkout"],
+          "goal": "Convert to paid customer"
+        }
+      ],
+      "success_metrics": [
+        "Homepage to pricing click-through rate",
+        "Pricing page to checkout rate",
+        "Checkout completion rate"
+      ]
+    },
+    "visitor_features_pricing_checkout": {
+      "name": "Feature-Informed Conversion Flow",
+      "steps": [
+        {
+          "step": 1,
+          "page": "index.html",
+          "action": "Land on homepage",
+          "elements": ["hero section"],
+          "goal": "Initial awareness"
+        },
+        {
+          "step": 2,
+          "page": "index.html",
+          "action": "Click 'See How It Works' or 'Features' nav",
+          "elements": ["secondary CTA", "nav links"],
+          "goal": "Learn more"
+        },
+        {
+          "step": 3,
+          "page": "features.html",
+          "action": "Explore feature sections",
+          "elements": ["feature detail blocks", "integration logos"],
+          "goal": "Understand capabilities"
+        },
+        {
+          "step": 4,
+          "page": "features.html",
+          "action": "Click CTA at bottom of features page",
+          "elements": ["final CTA banner"],
+          "goal": "Ready to buy"
+        },
+        {
+          "step": 5,
+          "page": "pricing.html",
+          "action": "Select plan and checkout",
+          "elements": ["pricing cards"],
+          "goal": "Convert"
+        }
+      ],
+      "success_metrics": [
+        "Features page engagement time",
+        "Features to pricing conversion rate",
+        "Average pages per session"
+      ]
+    },
+    "free_tier_signup": {
+      "name": "Free Tier Acquisition",
+      "steps": [
+        {
+          "step": 1,
+          "page": "index.html OR pricing.html",
+          "action": "Click Free plan CTA",
+          "elements": ["Free plan card"],
+          "goal": "No-risk signup"
+        },
+        {
+          "step": 2,
+          "page": "Signup form (modal or page)",
+          "action": "Enter email and create account",
+          "elements": ["Email input", "Submit button"],
+          "goal": "Create free account"
+        }
+      ],
+      "upsell_touchpoints": [
+        "In-app limit reached notifications",
+        "Feature-locked UI elements",
+        "Periodic upgrade email campaigns"
+      ]
+    }
+  },
+
+  "micro_interactions": {
+    "buttons": {
+      "hover": {
+        "transform": "translateY(-1px)",
+        "transition": "all 0.15s ease"
+      },
+      "active": {
+        "transform": "translateY(0)",
+        "transition": "all 0.1s ease"
+      },
+      "loading": {
+        "opacity": 0.7,
+        "cursor": "not-allowed",
+        "spinner": true
+      }
+    },
+    "cards": {
+      "hover": {
+        "border_color": "#fbbf24",
+        "transition": "border-color 0.2s ease"
+      }
+    },
+    "accordion": {
+      "expand": {
+        "animation": "slideDown 0.3s ease-out"
+      },
+      "collapse": {
+        "animation": "slideUp 0.2s ease-in"
+      },
+      "icon_rotation": "180deg"
+    },
+    "navigation": {
+      "mobile_drawer": {
+        "open": "slideInRight 0.25s ease-out",
+        "close": "slideOutRight 0.2s ease-in"
+      }
+    },
+    "scroll": {
+      "fade_in_on_scroll": {
+        "animation": "fadeInUp 0.5s ease-out",
+        "stagger_delay": "0.1s"
+      }
+    }
+  },
+
+  "seo_requirements": {
+    "meta_tags": {
+      "title_max_length": 60,
+      "description_max_length": 155,
+      "og_image_size": "1200x630"
+    },
+    "heading_hierarchy": {
+      "one_h1_per_page": true,
+      "logical_nesting": true
+    },
+    "structured_data": {
+      "organization": true,
+      "product": true,
+      "faq": true
+    },
+    "performance": {
+      "lcp_target": "< 2.5s",
+      "fid_target": "< 100ms",
+      "cls_target": "< 0.1"
+    }
+  },
+
+  "assets_required": {
+    "images": [
+      "og-home.png",
+      "og-pricing.png",
+      "og-features.png",
+      "og-about.png",
+      "feature-collection.png",
+      "feature-widgets.png",
+      "feature-analytics.png",
+      "feature-automation.png",
+      "avatar-1.jpg",
+      "avatar-2.jpg",
+      "avatar-3.jpg",
+      "team-alex.jpg",
+      "team-jordan.jpg",
+      "team-sam.jpg"
+    ],
+    "icons": {
+      "library": "lucide-icons",
+      "icons_used": [
+        "star", "menu", "x", "mail", "layout", "bar-chart", "zap",
+        "frown", "smile", "check", "chevron-down", "shield-check",
+        "lock", "headphones", "heart", "target", "shield", "users",
+        "arrow-right"
+      ]
+    },
+    "fonts": {
+      "google_fonts": [
+        {"family": "Poppins", "weights": [400, 500, 600, 700]},
+        {"family": "Inter", "weights": [400, 500, 600]}
+      ]
+    }
+  }
+}

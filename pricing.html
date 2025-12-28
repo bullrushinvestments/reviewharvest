@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing - ReviewHarvest</title>
+    <meta name="description" content="Simple, transparent pricing for ReviewHarvest. Start free, upgrade as you grow. No hidden fees, cancel anytime.">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="ReviewHarvest Pricing - Affordable Plans for Every Business">
+    <meta property="og:description" content="Choose the perfect plan for your business. Start with our free tier or unlock advanced features with Growth and Pro plans.">
+    <meta property="og:type" content="website">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#fbbf24',
+                        secondary: '#7c3aed',
+                        accent: '#10b981'
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'system-ui', 'sans-serif'],
+                        display: ['Poppins', 'system-ui', 'sans-serif']
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Google Analytics 4 -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-5B00STQFQL"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-5B00STQFQL');
+    </script>
+</head>
+<body class="font-sans antialiased bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex items-center">
+                    <a href="index.html" class="font-display text-2xl font-bold text-secondary">
+                        ReviewHarvest
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="features.html" class="text-gray-700 hover:text-secondary transition">Features</a>
+                    <a href="pricing.html" class="text-secondary font-semibold">Pricing</a>
+                    <a href="about.html" class="text-gray-700 hover:text-secondary transition">About</a>
+                    <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="bg-primary text-gray-900 px-6 py-2 rounded-lg font-semibold hover:bg-yellow-500 transition">
+                        Start Free Trial
+                    </a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-700 hover:text-secondary">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t">
+            <div class="px-4 py-4 space-y-3">
+                <a href="features.html" class="block text-gray-700 hover:text-secondary transition">Features</a>
+                <a href="pricing.html" class="block text-secondary font-semibold">Pricing</a>
+                <a href="about.html" class="block text-gray-700 hover:text-secondary transition">About</a>
+                <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="block bg-primary text-gray-900 px-6 py-2 rounded-lg font-semibold text-center hover:bg-yellow-500 transition">
+                    Start Free Trial
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="bg-gradient-to-br from-secondary to-purple-700 text-white py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="font-display text-4xl sm:text-5xl font-bold mb-6">
+                Simple, Transparent <span class="text-primary">Pricing</span>
+            </h1>
+            <p class="text-xl text-purple-100 max-w-2xl mx-auto mb-8">
+                Start free and scale as you grow. All plans include a 14-day free trial with no credit card required.
+            </p>
+            <div class="inline-flex bg-white/10 backdrop-blur rounded-lg p-1">
+                <button id="monthly-btn" class="px-6 py-2 rounded-md font-semibold transition bg-white text-secondary">
+                    Monthly
+                </button>
+                <button id="annual-btn" class="px-6 py-2 rounded-md font-semibold transition text-white hover:bg-white/10">
+                    Annual <span class="text-primary text-sm">(Save 20%)</span>
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Cards -->
+    <section class="py-20 -mt-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Free Plan -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 border-2 border-gray-100">
+                    <div class="text-center mb-8">
+                        <h3 class="font-display text-2xl font-bold text-gray-900 mb-2">Free</h3>
+                        <p class="text-gray-600 mb-6">Perfect for getting started</p>
+                        <div class="mb-6">
+                            <span class="text-5xl font-bold text-gray-900">$0</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                        <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="block w-full bg-gray-100 text-gray-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+                            Get Started Free
+                        </a>
+                    </div>
+
+                    <div class="space-y-4">
+                        <p class="font-semibold text-gray-900 text-sm uppercase tracking-wide">What's Included:</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">Up to 10 reviews per month</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">Basic email templates</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">1 review widget</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">Basic analytics</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">Email support</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700">Spam detection</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Growth Plan (Popular) -->
+                <div class="bg-gradient-to-br from-primary to-yellow-500 rounded-2xl shadow-2xl p-8 transform lg:scale-110 relative">
+                    <div class="absolute -top-4 left-1/2 transform -translate-x-1/2">
+                        <span class="bg-secondary text-white px-6 py-2 rounded-full text-sm font-bold shadow-lg">
+                            MOST POPULAR
+                        </span>
+                    </div>
+
+                    <div class="text-center mb-8">
+                        <h3 class="font-display text-2xl font-bold text-gray-900 mb-2">Growth</h3>
+                        <p class="text-gray-800 mb-6">For growing businesses</p>
+                        <div class="mb-6">
+                            <span class="text-5xl font-bold text-gray-900 monthly-price">$19</span>
+                            <span class="text-5xl font-bold text-gray-900 annual-price hidden">$15</span>
+                            <span class="text-gray-800">/month</span>
+                        </div>
+                        <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="block w-full bg-gray-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-gray-800 transition shadow-lg">
+                            Start Free Trial
+                        </a>
+                        <p class="text-gray-800 text-sm mt-3">14-day free trial, no credit card required</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <p class="font-semibold text-gray-900 text-sm uppercase tracking-wide">Everything in Free, plus:</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">Up to 100 reviews per month</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">Automated email campaigns</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">Unlimited widgets</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">Custom branding</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">Advanced analytics dashboard</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">Sentiment analysis</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">5 integrations (Shopify, etc.)</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-gray-900 mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-900 font-medium">Priority email support</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Pro Plan -->
+                <div class="bg-white rounded-2xl shadow-lg p-8 border-2 border-gray-100">
+                    <div class="text-center mb-8">
+                        <h3 class="font-display text-2xl font-bold text-gray-900 mb-2">Pro</h3>
+                        <p class="text-gray-600 mb-6">For established businesses</p>
+                        <div class="mb-6">
+                            <span class="text-5xl font-bold text-gray-900 monthly-price">$39</span>
+                            <span class="text-5xl font-bold text-gray-900 annual-price hidden">$31</span>
+                            <span class="text-gray-600">/month</span>
+                        </div>
+                        <a href="https://buy.stripe.com/00w6oJc8g6o43jo39h7Vm0m" class="block w-full bg-secondary text-white px-6 py-3 rounded-lg font-semibold hover:bg-purple-700 transition">
+                            Start Free Trial
+                        </a>
+                        <p class="text-gray-600 text-sm mt-3">14-day free trial, no credit card required</p>
+                    </div>
+
+                    <div class="space-y-4">
+                        <p class="font-semibold text-gray-900 text-sm uppercase tracking-wide">Everything in Growth, plus:</p>
+                        <ul class="space-y-3">
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">Unlimited reviews</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">Unlimited integrations</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">Full API access</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">White-label options</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">Multi-location support</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">Advanced security & compliance</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">Dedicated account manager</span>
+                            </li>
+                            <li class="flex items-start">
+                                <svg class="w-5 h-5 text-accent mr-3 flex-shrink-0 mt-0.5" fill="currentColor" viewBox="0 0 20 20">
+                                    <path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/>
+                                </svg>
+                                <span class="text-gray-700 font-medium">24/7 priority support</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feature Comparison Table -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-display text-3xl font-bold text-center text-gray-900 mb-12">
+                Detailed Feature Comparison
+            </h2>
+
+            <div class="overflow-x-auto">
+                <table class="w-full text-left">
+                    <thead class="bg-gray-50">
+                        <tr>
+                            <th class="px-6 py-4 font-semibold text-gray-900">Feature</th>
+                            <th class="px-6 py-4 font-semibold text-gray-900 text-center">Free</th>
+                            <th class="px-6 py-4 font-semibold text-gray-900 text-center bg-primary/10">Growth</th>
+                            <th class="px-6 py-4 font-semibold text-gray-900 text-center">Pro</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-200">
+                        <tr>
+                            <td class="px-6 py-4 text-gray-700">Monthly reviews</td>
+                            <td class="px-6 py-4 text-center text-gray-600">10</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 font-semibold">100</td>
+                            <td class="px-6 py-4 text-center font-semibold">Unlimited</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 text-gray-700">Review widgets</td>
+                            <td class="px-6 py-4 text-center text-gray-600">1</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 font-semibold">Unlimited</td>
+                            <td class="px-6 py-4 text-center font-semibold">Unlimited</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-gray-700">Email templates</td>
+                            <td class="px-6 py-4 text-center text-gray-600">Basic</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 font-semibold">Advanced</td>
+                            <td class="px-6 py-4 text-center font-semibold">Advanced + Custom</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 text-gray-700">Automated campaigns</td>
+                            <td class="px-6 py-4 text-center text-gray-600">—</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 text-accent">✓</td>
+                            <td class="px-6 py-4 text-center text-accent">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-gray-700">Analytics dashboard</td>
+                            <td class="px-6 py-4 text-center text-gray-600">Basic</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 font-semibold">Advanced</td>
+                            <td class="px-6 py-4 text-center font-semibold">Advanced + Export</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 text-gray-700">Sentiment analysis</td>
+                            <td class="px-6 py-4 text-center text-gray-600">—</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 text-accent">✓</td>
+                            <td class="px-6 py-4 text-center text-accent">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-gray-700">Platform integrations</td>
+                            <td class="px-6 py-4 text-center text-gray-600">—</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 font-semibold">5</td>
+                            <td class="px-6 py-4 text-center font-semibold">Unlimited</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 text-gray-700">API access</td>
+                            <td class="px-6 py-4 text-center text-gray-600">—</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 text-gray-600">—</td>
+                            <td class="px-6 py-4 text-center text-accent">✓</td>
+                        </tr>
+                        <tr>
+                            <td class="px-6 py-4 text-gray-700">White-label</td>
+                            <td class="px-6 py-4 text-center text-gray-600">—</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 text-gray-600">—</td>
+                            <td class="px-6 py-4 text-center text-accent">✓</td>
+                        </tr>
+                        <tr class="bg-gray-50">
+                            <td class="px-6 py-4 text-gray-700">Support</td>
+                            <td class="px-6 py-4 text-center text-gray-600">Email</td>
+                            <td class="px-6 py-4 text-center bg-primary/5 font-semibold">Priority Email</td>
+                            <td class="px-6 py-4 text-center font-semibold">24/7 Priority</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="font-display text-3xl font-bold text-center text-gray-900 mb-12">
+                Frequently Asked Questions
+            </h2>
+
+            <div class="space-y-6">
+                <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Can I change plans later?</h3>
+                    <p class="text-gray-600">Absolutely! You can upgrade or downgrade your plan at any time. Changes take effect at the start of your next billing cycle.</p>
+                </div>
+
+                <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">What happens if I exceed my review limit?</h3>
+                    <p class="text-gray-600">We'll notify you when you're approaching your limit. You can either upgrade to a higher plan or wait until your next billing cycle. We never stop collecting reviews without warning.</p>
+                </div>
+
+                <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Is there a setup fee?</h3>
+                    <p class="text-gray-600">No setup fees, ever. All plans include free onboarding assistance and access to our documentation and tutorials.</p>
+                </div>
+
+                <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Can I cancel anytime?</h3>
+                    <p class="text-gray-600">Yes! Cancel anytime with no penalties or fees. Your account will remain active until the end of your current billing period.</p>
+                </div>
+
+                <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">Do you offer annual billing?</h3>
+                    <p class="text-gray-600">Yes! Pay annually and save 20%. Annual plans are billed once per year and include the same 14-day free trial.</p>
+                </div>
+
+                <div class="bg-white rounded-lg p-6 shadow-sm">
+                    <h3 class="font-semibold text-lg text-gray-900 mb-2">What payment methods do you accept?</h3>
+                    <p class="text-gray-600">We accept all major credit cards (Visa, Mastercard, American Express, Discover) through our secure Stripe payment processor.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-20 bg-gradient-to-br from-secondary to-purple-700">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="font-display text-4xl font-bold text-white mb-6">
+                Ready to Start Collecting Reviews?
+            </h2>
+            <p class="text-xl text-purple-100 mb-8">
+                Join 5,000+ businesses using ReviewHarvest to grow their social proof
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k" class="bg-primary text-gray-900 px-8 py-4 rounded-lg font-semibold text-lg hover:bg-yellow-500 transition">
+                    Start Free Trial
+                </a>
+                <a href="features.html" class="bg-white/10 backdrop-blur text-white px-8 py-4 rounded-lg font-semibold text-lg hover:bg-white/20 transition">
+                    See All Features
+                </a>
+            </div>
+            <p class="text-purple-200 text-sm mt-6">
+                No credit card required • 14-day free trial • Cancel anytime
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="font-display text-xl font-bold text-white mb-4">ReviewHarvest</h3>
+                    <p class="text-sm">
+                        Automated testimonial collection for growing businesses.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Product</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="features.html" class="hover:text-primary transition">Features</a></li>
+                        <li><a href="pricing.html" class="hover:text-primary transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Integrations</a></li>
+                        <li><a href="#" class="hover:text-primary transition">API Docs</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Company</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="about.html" class="hover:text-primary transition">About</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Blog</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Careers</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-semibold text-white mb-4">Legal</h4>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-primary transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Terms of Service</a></li>
+                        <li><a href="#" class="hover:text-primary transition">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-sm">
+                <p>&copy; 2024 ReviewHarvest. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        document.getElementById('mobile-menu-button').addEventListener('click', function() {
+            const menu = document.getElementById('mobile-menu');
+            menu.classList.toggle('hidden');
+        });
+
+        // Billing Toggle
+        const monthlyBtn = document.getElementById('monthly-btn');
+        const annualBtn = document.getElementById('annual-btn');
+        const monthlyPrices = document.querySelectorAll('.monthly-price');
+        const annualPrices = document.querySelectorAll('.annual-price');
+
+        monthlyBtn.addEventListener('click', function() {
+            monthlyBtn.classList.add('bg-white', 'text-secondary');
+            monthlyBtn.classList.remove('text-white');
+            annualBtn.classList.remove('bg-white', 'text-secondary');
+            annualBtn.classList.add('text-white');
+
+            monthlyPrices.forEach(price => price.classList.remove('hidden'));
+            annualPrices.forEach(price => price.classList.add('hidden'));
+        });
+
+        annualBtn.addEventListener('click', function() {
+            annualBtn.classList.add('bg-white', 'text-secondary');
+            annualBtn.classList.remove('text-white');
+            monthlyBtn.classList.remove('bg-white', 'text-secondary');
+            monthlyBtn.classList.add('text-white');
+
+            annualPrices.forEach(price => price.classList.remove('hidden'));
+            monthlyPrices.forEach(price => price.classList.add('hidden'));
+        });
+    </script>
+</body>
+</html>

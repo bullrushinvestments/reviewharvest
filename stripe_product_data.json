@@ -1,0 +1,38 @@
+{
+  "business_name": "ReviewHarvest",
+  "created_at": "2024-12-27",
+  "products": [
+    {
+      "tier": "Growth",
+      "product_id": "prod_TgTzrzKdXSif3F",
+      "price_id": "price_1Sj71OPQdMywmVkHMyp5V3SC",
+      "amount": 1900,
+      "interval": "month",
+      "payment_link": "https://buy.stripe.com/9B65kF1tC3bSf268tB7Vm0k"
+    },
+    {
+      "tier": "Growth Annual",
+      "product_id": "prod_TgTzkmbuvQTASq",
+      "price_id": "price_1Sj71PPQdMywmVkHgy45iKvb",
+      "amount": 19000,
+      "interval": "year",
+      "payment_link": "https://buy.stripe.com/aFa00lego8wc07ch077Vm0l"
+    },
+    {
+      "tier": "Pro",
+      "product_id": "prod_TgTz1zo6Mt6hjl",
+      "price_id": "price_1Sj71PPQdMywmVkHMmcVXsRo",
+      "amount": 3900,
+      "interval": "month",
+      "payment_link": "https://buy.stripe.com/00w6oJc8g6o43jo39h7Vm0m"
+    },
+    {
+      "tier": "Pro Annual",
+      "product_id": "prod_TgTzUGf9b6avyn",
+      "price_id": "price_1Sj71QPQdMywmVkHFTsgiSWl",
+      "amount": 39000,
+      "interval": "year",
+      "payment_link": "https://buy.stripe.com/5kQaEZ3BKdQw9HMbFN7Vm0n"
+    }
+  ]
+}
